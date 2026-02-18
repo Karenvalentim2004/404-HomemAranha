@@ -1,0 +1,79 @@
+body {
+  margin: 0;
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background: linear-gradient(to bottom, #0b0b0b, #1e1e50, #6b1919);
+
+}
+ 
+.linha-404 {
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: center;
+  gap: 10px;
+  width: 100%;
+}
+
+.numero {
+  font-size: 500px;
+  line-height: 0.8;
+  margin: 0;
+  display: flex;
+  align-items: center;
+}
+
+.app-container {
+  flex-grow: 1;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+}
+
+.drop-container {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 12px;
+}
+
+/* Definição da animação */
+@keyframes subir {
+  from {
+    opacity: 0;
+    transform: translateY(30px);
+  }
+
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+/* Aplicando ao texto */
+.texto {
+  margin: 0;
+  font-size: 40px;
+  color: white;
+  text-align: center;
+
+  animation: subir 1s ease-out forwards;
+  animation-delay: 1.5s;
+  opacity: 0;
+}
+
+/* imagem */
+.animada {
+  width: 300px;
+  transform: translateY(-700px) rotate(0deg);
+  animation: cair 2s ease-out forwards
+}
+
+/* queda */
+@keyframes cair {
+  to {
+    transform: translateY(0) rotate(0deg);
+  }
+}
